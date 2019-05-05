@@ -9,38 +9,38 @@ oracle: `alter table TABLE_NAME ADD (NEW_COLUMN_NAME nvarchar2(20));`
 
 ## 类型支持
 
-对于数据源 Mysql 也不是所有类型都是支持的，所以一定要注意了！  
-类型 | 是否支持  
-:-|:-: 
-BIT | Y 
-TINYINT | Y 
-SMALLINT | Y 
-MEDIUMINT | Y 
-INT | Y 
-INTEGER | Y 
-BIGINT | Y 
-FLOAT | Y 
-DOUBLE | Y 
-DECIMAL | Y 
-DATE | Y 
-DATETIME | Y 
-TIMESTAMP | Y 
-TIME | Y 
-CHAR | Y 
-VARCHAR | Y 
-TINYBLOB | Y 
-BLOB | Y
-MEDIUMBLOB | Y 
-LONGBLOB | Y 
-TINYTEXT | Y 
-TEXT | Y 
-MEDIUMTEXT | Y 
-LONGTEXT | Y 
-ENUM | N 
-REAL | N 
-SET | N 
-YEAR | N 
-NUMERIC | N 
-BINARY | N 
-VARBINARY | N      
- 
+对于数据源 Mysql 也不是所有类型都是支持的，所以一定要注意了！
+
+| 类型       | 是否支持 |
+| :--------- | :------: |
+| BIT        |    Y     |
+| TINYINT    |    Y     |
+| SMALLINT   |    Y     |
+| MEDIUMINT  |    Y     |
+| INT        |    Y     |
+| INTEGER    |    Y     |
+| BIGINT     |    Y     |
+| FLOAT      |    Y     |
+| DOUBLE     |    Y     |
+| DECIMAL    |    Y     |
+| DATE       |    Y     |
+| DATETIME   |    Y     |
+| TIMESTAMP  |    Y     |
+| TIME       |    Y     |
+| CHAR       |    Y     |
+| VARCHAR    |    Y     |
+| TINYBLOB   |    Y     |
+| BLOB       |    Y     |
+| MEDIUMBLOB |    Y     |
+| LONGBLOB   |    Y     |
+| TINYTEXT   |    Y     |
+| TEXT       |    Y     |
+| MEDIUMTEXT |    Y     |
+| LONGTEXT   |    Y     |
+| ENUM       |    N     |
+| REAL       |    N     |
+| SET        |    N     |
+| YEAR       |    N     |
+| NUMERIC    |    N     |
+| BINARY     |    N     |
+| VARBINARY  |    N     |
