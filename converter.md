@@ -43,3 +43,11 @@ oracle: `alter table TABLE_NAME ADD (NEW_COLUMN_NAME nvarchar2(20));`
 |NUMERIC | N |
 |BINARY | N |
 |VARBINARY | N |
+
+
+Name | Academy | score 
+- | :-: | -: 
+Harry Potter | Gryffindor| 90 
+Hermione Granger | Gryffindor | 100 
+Draco Malfoy | Slytherin | 90
+ 
