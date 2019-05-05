@@ -45,6 +45,14 @@ oracle: `alter table TABLE_NAME ADD (NEW_COLUMN_NAME nvarchar2(20));`
 | BINARY     |    N     |
 | VARBINARY  |    N     |
 
+## 目标数据库
+
+- [db2](https://github.com/wz2cool/canal-utils/wiki/converter-db2-mapping)
+- [hive](https://github.com/wz2cool/canal-utils/wiki/converter-hive-mapping)
+- [mssql](https://github.com/wz2cool/canal-utils/wiki/converter-mssql-mapping)
+- [oracle](https://github.com/wz2cool/canal-utils/wiki/converter-oracle-mapping)
+- [postgresql](https://github.com/wz2cool/canal-utils/wiki/converter-postgresql-mapping)
+
 ## 其他问题
 
 这里我会把所有 CHAR 类型映射到 VARCHAR 上面，主要是我插入以后查询出来的字符串都会带空格，可能是 CHAR 是定长的原因，所有这里我都映射到了变长上面去了。
