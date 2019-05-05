@@ -26,3 +26,6 @@
 | TEXT       | STRING    |                |
 | MEDIUMTEXT | STRING    |                |
 | LONGTEXT   | STRING    |                |
+
+# 注意
+1. hive 这里不支持 DROP COLUMN

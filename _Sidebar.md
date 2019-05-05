@@ -3,3 +3,7 @@
 - [[Home]]
 - [转换器](converter)
   - [DB2](converter-db2-mapping)
+  - [hive](converter-db2-mapping)
+  - [mssql](converter-mssql-mapping)
+  - [oracle](converter-oracle-mapping)
+  - [postgresql](converter-postgresql-mapping)
