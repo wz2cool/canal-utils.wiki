@@ -1,8 +1,45 @@
-# 转化器
+# 转换器
 
 ## 简介
 
-转化器的目的其实是为了把 canal 中的 mysql 中 sql 语句转化到不同数据库上执行，举个例子添加一个列：  
+转换器的目的其实是为了把 canal 中的 mysql 中 sql 语句转换到不同数据库上执行，举个例子添加一个列：  
 Mysql: `alter table TABLE_NAME add column NEW_COLUMN_NAME varchar(20);`  
 oracle: `alter table TABLE_NAME ADD (NEW_COLUMN_NAME nvarchar2(20));`  
-不同数据库的 sql 对添加列发现其实是不一样的， 这个就是需要转化器进行转换。
+不同数据库的 sql 对添加列发现其实是不一样的， 这个就是需要转换器进行转换。
+
+## 类型支持
+
+对于数据源 Mysql 也不是所有类型都是支持的，所以一定要注意了！  
+类型 | 是否支持  
+:-|:-:
+BIT | Y
+TINYINT | Y
+SMALLINT | Y
+MEDIUMINT | Y
+INT | Y
+INTEGER | Y
+BIGINT | Y
+FLOAT | Y 
+DOUBLE | Y
+DECIMAL | Y
+DATE | Y
+DATETIME | Y
+TIMESTAMP | Y
+TIME | Y
+CHAR | Y
+VARCHAR | Y
+TINYBLOB | Y
+BLOB | Y
+MEDIUMBLOB | Y
+LONGBLOB | Y
+TINYTEXT | Y 
+TEXT | Y 
+MEDIUMTEXT | Y
+LONGTEXT | Y
+ENUM | N
+REAL | N
+SET | N
+YEAR | N
+NUMERIC | N
+BINARY | N
+VARBINARY | N
