@@ -1,6 +1,6 @@
 # 映射关系
 
-| Mysql      | Hive      | comment         |
+| Mysql      | mssql      | comment         |
 | :--------- | :-------- | :-------------- |
 | BIT        | BIT       |                 |
 | TINYINT    | TINYINT   |                 |
