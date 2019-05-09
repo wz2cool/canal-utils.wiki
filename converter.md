@@ -54,5 +54,5 @@ oracle: `alter table TABLE_NAME ADD (NEW_COLUMN_NAME nvarchar2(20));`
 - [postgresql](https://github.com/wz2cool/canal-utils/wiki/converter-postgresql-mapping)
 
 ## 其他问题
-
+### CHAR 数据映射
 这里我会把所有 CHAR 类型映射到 VARCHAR 上面，主要是我插入以后查询出来的字符串都会带空格，可能是 CHAR 是定长的原因，所有这里我都映射到了变长上面去了。
